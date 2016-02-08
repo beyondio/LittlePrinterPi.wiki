@@ -1,5 +1,5 @@
 ####[[Getting started|home]]
 ####[[Image|image]]
 ####[[Install script|script]]
-####[[FAQ|FAQ]]
+####[[FAQ & help|FAQ]]
 ####[[Credits|credits]]
