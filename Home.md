@@ -11,3 +11,7 @@ You can either:
 1. Install the [[pre-made image|image]]: pick this if you just want start printing again.  At the moment you can log in with Twitter and send messages to your Little Printer.
 2. Use [[the install script|script]]: pick this if you want a working Sirius installation which you can use to further explore and develop Sirius. The script sets up a virtualenv which makes it easier to work in.
 3. Explore the script and manually follow all the steps.  Use this if you know what you're doing or want to set up something specific.  The install script should work -caveat emptor- on any debian based linux distribution, but you will have to install the appropriate PhantomJS as described [here](https://gist.github.com/hako/f8944cfa7b8fb8115f6d#installing-phantomjs).
+
+### More information
+* Check out the [[FAQ|FAQ]]
+* [[Credits & thanks|credits]]
