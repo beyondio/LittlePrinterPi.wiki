@@ -1,4 +1,4 @@
-####[[Start|home]]
+####[[Getting started|home]]
 ####[[Image|image]]
 ####[[Install script|script]]
 ####[[FAQ|FAQ]]
