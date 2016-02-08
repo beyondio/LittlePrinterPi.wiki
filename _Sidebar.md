@@ -1,1 +1,5 @@
+####[[Start|home]]
+####[[Image|image]]
+####[[Install script|script]]
+####[[FAQ|FAQ]]
 ####[[Credits|credits]]
