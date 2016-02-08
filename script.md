@@ -3,7 +3,7 @@
 ### Step 1: Get a barebones Raspbian on to the SD card.  
 
 You can of course install another flavour of Linux on your Raspberry Pi if you prefer, but these instructions will assume Raspbian.
-- Download the latest release : [here](https://github.com/debian-pi/raspbian-ua-netinst/releases/latest)
+- Download the latest Raspbian release : [here](https://github.com/debian-pi/raspbian-ua-netinst/releases/latest)
 - Unzip the downloaded file
 - Insert and format your SD card as FAT32 (MS-DOS on Mac OS X) and extract the installer files in the root of the freshly formatted filesystem.
 - Insert the SD card from your PC into your Raspberry Pi. You can just power on your Pi and cross your fingers.  The activity LED shoud start blinking
